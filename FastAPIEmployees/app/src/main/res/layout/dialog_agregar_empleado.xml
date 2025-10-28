@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre" />
+
+    <EditText
+        android:id="@+id/etPuesto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Puesto"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/etSalario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Salario (entero)"
+        android:inputType="number"
+        android:layout_marginTop="8dp" />
+</LinearLayout>
